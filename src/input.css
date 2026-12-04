@@ -1,0 +1,77 @@
+@import "tailwindcss";
+/* Dark Mode */
+html.dark body {
+  background-color: #111827 !important;
+  color: #f9fafb !important;
+}
+
+html.dark body section,
+html.dark body header,
+html.dark body footer,
+html.dark body nav,
+html.dark body article,
+html.dark body .bg-white {
+  background-color: #1f2937 !important;
+  color: #f9fafb !important;
+}
+
+html.dark body h1,
+html.dark body h2,
+html.dark body h3,
+html.dark body p,
+html.dark body a,
+html.dark body span,
+html.dark body label {
+  color: #f9fafb;
+}
+
+html.dark body input,
+html.dark body textarea,
+html.dark body select {
+  background-color: #374151;
+  color: white;
+  border-color: #6b7280;
+}
+/* Keep Blog Cards White in Dark Mode */
+html.dark #blog .blog-card {
+  background-color: #ffffff !important;
+  color: #334155 !important;
+}
+
+html.dark #blog .blog-card a {
+  color: #334155 !important;
+}
+
+html.dark #blog .blog-card a:hover {
+  color: #3b82f6 !important;
+}
+
+html.dark #blog .blog-card p {
+  color: #475569 !important;
+}
+
+html.dark #blog .blog-card span {
+  color: #94a3b8 !important;
+}
+
+html.dark #blog .blog-card hr {
+  border-color: #e2e8f0 !important;
+}
+/* Keep Features Cards White in Dark Mode */
+html.dark section .feature-card {
+  background-color: #ffffff !important;
+  color: #334155 !important;
+}
+
+html.dark section .feature-card h3 {
+  color: #475569 !important;
+}
+
+html.dark section .feature-card a {
+  color: #3b82f6 !important;
+}
+/* Keep Company Logos White in Dark Mode */
+html.dark body section img.brand-logo {
+  background-color: #ffffff !important;
+  border-color: #e2e8f0 !important;
+}
